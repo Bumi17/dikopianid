@@ -1,0 +1,212 @@
+{
+  "updatedAt": "2026-07-12T00:00:00.000Z",
+  "categories": [
+    {
+      "id": "coffee",
+      "name": "Coffee",
+      "items": [
+        {
+          "id": "kenangan-mantan",
+          "name": "Kopi Kenangan Mantan",
+          "desc": "Kopi susu gula aren, signature dan best seller.",
+          "priceOriginal": {
+            "R": 22000,
+            "L": 27000
+          },
+          "priceJasdor": {
+            "R": 18000,
+            "L": 23000
+          },
+          "stock": {
+            "R": 12,
+            "L": 8
+          },
+          "available": {
+            "R": true,
+            "L": true
+          }
+        },
+        {
+          "id": "kenangan-hazelnut",
+          "name": "Kopi Kenangan Hazelnut",
+          "desc": "Kopi susu gula aren dengan aroma hazelnut.",
+          "priceOriginal": {
+            "R": 23000,
+            "L": 28000
+          },
+          "priceJasdor": {
+            "R": 19000,
+            "L": 24000
+          },
+          "stock": {
+            "R": 10,
+            "L": 6
+          },
+          "available": {
+            "R": true,
+            "L": true
+          }
+        },
+        {
+          "id": "es-kopi-susu",
+          "name": "Es Kopi Susu Kenangan",
+          "desc": "Perpaduan kopi dan susu segar, tidak terlalu manis.",
+          "priceOriginal": {
+            "R": 20000,
+            "L": 25000
+          },
+          "priceJasdor": {
+            "R": 16000,
+            "L": 21000
+          },
+          "stock": {
+            "R": 15,
+            "L": 10
+          },
+          "available": {
+            "R": true,
+            "L": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "little-kenangan",
+      "name": "Little Kenangan",
+      "items": [
+        {
+          "id": "choco-oatside",
+          "name": "Choco Oatside",
+          "desc": "Cokelat lembut dengan oat milk, non-kopi.",
+          "priceOriginal": {
+            "R": 24000,
+            "L": 29000
+          },
+          "priceJasdor": {
+            "R": 20000,
+            "L": 25000
+          },
+          "stock": {
+            "R": 8,
+            "L": 5
+          },
+          "available": {
+            "R": true,
+            "L": true
+          }
+        },
+        {
+          "id": "taro-latte",
+          "name": "Taro Latte Kenangan",
+          "desc": "Taro creamy dengan sentuhan susu, non-kopi.",
+          "priceOriginal": {
+            "R": 23000,
+            "L": 28000
+          },
+          "priceJasdor": {
+            "R": 19000,
+            "L": 24000
+          },
+          "stock": {
+            "R": 8,
+            "L": 5
+          },
+          "available": {
+            "R": true,
+            "L": true
+          }
+        },
+        {
+          "id": "matcha-latte",
+          "name": "Matcha Latte Kenangan",
+          "desc": "Matcha Jepang dengan susu segar, non-kopi.",
+          "priceOriginal": {
+            "R": 25000,
+            "L": 30000
+          },
+          "priceJasdor": {
+            "R": 21000,
+            "L": 26000
+          },
+          "stock": {
+            "R": 6,
+            "L": 4
+          },
+          "available": {
+            "R": true,
+            "L": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "food-toast",
+      "name": "Food & Toast",
+      "items": [
+        {
+          "id": "toast-tiramisu",
+          "name": "Toast Tiramisu",
+          "desc": "Roti panggang topping krim tiramisu.",
+          "priceOriginal": {
+            "R": 18000,
+            "L": 18000
+          },
+          "priceJasdor": {
+            "R": 15000,
+            "L": 15000
+          },
+          "stock": {
+            "R": 10,
+            "L": 0
+          },
+          "available": {
+            "R": true,
+            "L": false
+          }
+        },
+        {
+          "id": "toast-kaya",
+          "name": "Toast Kaya Butter",
+          "desc": "Roti panggang selai kaya dan butter.",
+          "priceOriginal": {
+            "R": 15000,
+            "L": 15000
+          },
+          "priceJasdor": {
+            "R": 12000,
+            "L": 12000
+          },
+          "stock": {
+            "R": 12,
+            "L": 0
+          },
+          "available": {
+            "R": true,
+            "L": false
+          }
+        },
+        {
+          "id": "kentang-goreng",
+          "name": "Kentang Goreng",
+          "desc": "Kentang goreng renyah, cocok untuk teman ngopi.",
+          "priceOriginal": {
+            "R": 16000,
+            "L": 16000
+          },
+          "priceJasdor": {
+            "R": 13000,
+            "L": 13000
+          },
+          "stock": {
+            "R": 20,
+            "L": 0
+          },
+          "available": {
+            "R": true,
+            "L": false
+          }
+        }
+      ]
+    }
+  ]
+}
